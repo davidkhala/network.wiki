@@ -6,4 +6,5 @@
 
  
 ### Arista
-Less false alarm than DarkTrace
+- "Leader" in Forrest Q2 2023
+- Less false alarm than DarkTrace
