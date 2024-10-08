@@ -3,4 +3,6 @@
 
 
 ## Vendor
-- Arista
+ 
+### Arista
+Less false alarm than DarkTrace
